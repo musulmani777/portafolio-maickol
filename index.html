@@ -288,6 +288,8 @@
     }
     .project-link:hover { color: var(--green-dark); }
     .project-link svg { width: 14px; height: 14px; }
+    .project-links { display: flex; flex-wrap: wrap; gap: 15px; margin-top: auto; }
+    .project-links .project-link { margin-top: 0; }
 
     .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 58px; }
     .about-intro h2 {
@@ -417,7 +419,7 @@
   <main id="contenido" class="wrap">
     <section class="hero" id="inicio" aria-labelledby="nombre">
       <div>
-        <p class="eyebrow">Egresado de enseñanza media · En práctica</p>
+        <p class="eyebrow">Egresado de 4° medio · Especialidad en Programación</p>
         <h1 id="nombre">Hola, soy<br><span>Maickol Alejandro</span><br>Ibañez Veliz.</h1>
         <p class="hero-copy">Me gusta crear soluciones digitales que ayuden a las personas en su día a día. Aquí comparto algunos proyectos que he desarrollado durante mi formación.</p>
         <div class="actions">
@@ -457,10 +459,16 @@
           <h3>Sistema de reservas de biblioteca</h3>
           <p>Aplicación para consultar el calendario y solicitar horas en la biblioteca escolar. Incluye una interfaz móvil y una API con almacenamiento SQLite para gestionar las solicitudes.</p>
           <div class="tags"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">HTML · CSS · JS</span><span class="tag">PWA</span></div>
-          <a class="project-link" href="https://musulmani777.github.io/biblioteca-santafilomena/" target="_blank" rel="noopener noreferrer">
-            Abrir aplicación
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-          </a>
+          <div class="project-links">
+            <a class="project-link" href="https://musulmani777.github.io/biblioteca-santafilomena/" target="_blank" rel="noopener noreferrer">
+              Abrir aplicación
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+            <a class="project-link" href="https://github.com/musulmani777/biblioteca-santafilomena" target="_blank" rel="noopener noreferrer">
+              Ver código
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
         </article>
         <article class="project">
           <div class="project-top">
@@ -472,23 +480,29 @@
           <h3>Sala de Enlaces</h3>
           <p>App móvil para consultar horarios y solicitar el uso de la sala de computación. También permite reportar fallas en los equipos y revisar el estado de las solicitudes.</p>
           <div class="tags"><span class="tag">JavaScript</span><span class="tag">HTML · CSS</span><span class="tag">Apps Script</span><span class="tag">Google Sheets</span></div>
-          <a class="project-link" href="https://github.com/musulmani777" target="_blank" rel="noopener noreferrer">
-            Ver mis proyectos en GitHub
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-          </a>
+          <div class="project-links">
+            <a class="project-link" href="https://musulmani777.github.io/sala-de-enlaces/" target="_blank" rel="noopener noreferrer">
+              Abrir aplicación
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+            <a class="project-link" href="https://github.com/musulmani777/sala-de-enlaces" target="_blank" rel="noopener noreferrer">
+              Ver código
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
         </article>
         <article class="project">
           <div class="project-top">
             <span class="project-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 22h8m-4-4v4M7 8h10M7 11h4m-4 3h7"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><path d="M3 19v-1a6 6 0 0 1 12 0v1zM16 5.5a3 3 0 0 1 0 5.8M18 14a5 5 0 0 1 3 4v1h-4"/></svg>
             </span>
-            <span class="project-kind">Panel de administración · Escritorio</span>
+            <span class="project-kind">Proyecto en Python · Educación</span>
           </div>
-          <h3>Panel de gestión escolar</h3>
-          <p>Herramienta de escritorio para administrar reservas, solicitudes y reportes de equipos, con perfiles para la sala de computación y la biblioteca.</p>
-          <div class="tags"><span class="tag">Electron</span><span class="tag">JavaScript</span><span class="tag">Apps Script</span><span class="tag">Integración de API</span></div>
-          <a class="project-link" href="https://github.com/musulmani777" target="_blank" rel="noopener noreferrer">
-            Ver mis proyectos en GitHub
+          <h3>Sistema de registro escolar</h3>
+          <p>Proyecto para registrar y buscar estudiantes, calcular promedios y revisar indicadores académicos, de asistencia y convivencia. Aplicado para practicar programación orientada a objetos.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">POO</span><span class="tag">Validación de datos</span></div>
+          <a class="project-link" href="https://github.com/musulmani777/mini-proyecto-maickol" target="_blank" rel="noopener noreferrer">
+            Ver proyecto en GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
           </a>
         </article>
@@ -502,10 +516,16 @@
           <h3>Versiones móviles de mis proyectos</h3>
           <p>He preparado aplicaciones móviles instalables para que las soluciones de biblioteca y sala de enlaces puedan utilizarse desde teléfonos Android.</p>
           <div class="tags"><span class="tag">Android</span><span class="tag">PWA</span><span class="tag">Experiencia móvil</span></div>
-          <a class="project-link" href="https://github.com/musulmani777" target="_blank" rel="noopener noreferrer">
-            Conocer más en GitHub
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-          </a>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/musulmani777/biblioteca-santafilomena" target="_blank" rel="noopener noreferrer">
+              Biblioteca
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+            <a class="project-link" href="https://github.com/musulmani777/sala-de-enlaces" target="_blank" rel="noopener noreferrer">
+              Sala de Enlaces
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
         </article>
       </div>
     </section>
@@ -515,7 +535,7 @@
         <div class="about-intro">
           <p class="eyebrow">Mi camino</p>
           <h2 id="sobre-mi-titulo">Formándome y sumando experiencia.</h2>
-          <p>Acabo de egresar de 4° medio y actualmente estoy realizando mi práctica en la Escuela Santa Filomena. Me interesa seguir aprendiendo y aportar con herramientas tecnológicas útiles.</p>
+          <p>Egresé de 4° medio en la especialidad de Programación. En mi práctica en la Escuela Santa Filomena he desarrollado aplicaciones, apoyado actividades de co-docencia y realizado soporte técnico a computadores y estudiantes. Próximamente apoyaré el proceso de matrículas.</p>
         </div>
         <div class="timeline" aria-label="Trayectoria educativa y práctica">
           <div class="timeline-item">
@@ -536,7 +556,7 @@
           <div class="timeline-item">
             <span class="stage">Actualmente</span>
             <h3>Práctica en la Escuela Santa Filomena</h3>
-            <p>Realizando mi práctica profesional.</p>
+            <p>Desarrollo de aplicaciones, apoyo en co-docencia y soporte técnico a computadores y estudiantes. Próximamente apoyaré matrículas.</p>
           </div>
         </div>
       </div>
@@ -559,6 +579,8 @@
         <div class="tool"><span aria-hidden="true">◉</span>Aplicaciones web PWA</div>
         <div class="tool"><span aria-hidden="true">▣</span>Electron</div>
         <div class="tool"><span aria-hidden="true">↗</span>GitHub</div>
+        <div class="tool"><span aria-hidden="true">⌘</span>Soporte técnico PC</div>
+        <div class="tool"><span aria-hidden="true">◉</span>Co-docencia</div>
       </div>
     </section>
 
@@ -575,6 +597,9 @@
           </a>
           <a class="button secondary-dark" href="https://wa.me/56941719033" target="_blank" rel="noopener noreferrer" aria-label="Contactar a Maickol por WhatsApp">
             WhatsApp <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button secondary-dark" href="mailto:maickolibanez174@gmail.com">
+            Correo <span aria-hidden="true">↗</span>
           </a>
         </div>
       </div>
