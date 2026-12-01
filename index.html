@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="Portafolio de Maickol Alejandro Ibañez Veliz: proyectos de software, formación y práctica profesional.">
+  <title>Maickol Alejandro Ibañez Veliz | Portafolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17241f;
+      --muted: #64736c;
+      --line: #dce5df;
+      --paper: #f5f7f4;
+      --surface: #fff;
+      --green: #15714d;
+      --green-dark: #105b3e;
+      --green-soft: #e6f2eb;
+      --lime: #d5f36a;
+      --shadow: 0 18px 55px #183a2910;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 87% 5%, #e4efdf 0, transparent 26rem),
+        var(--paper);
+      color: var(--ink);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid #15714d88; outline-offset: 4px; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    .skip-link {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 5;
+      transform: translateY(-160%);
+      border-radius: 8px;
+      padding: 9px 13px;
+      background: var(--ink);
+      color: white;
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 76px;
+      border-bottom: 1px solid #dce5dfb8;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: -.03em;
+    }
+    .brand-mark {
+      display: grid;
+      width: 35px;
+      height: 35px;
+      place-items: center;
+      border-radius: 11px;
+      background: var(--ink);
+      color: var(--lime);
+      font-size: 13px;
+      letter-spacing: -.06em;
+    }
+    .nav { display: flex; align-items: center; gap: 25px; }
+    .nav a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .nav a:hover { color: var(--green); }
+    .nav .nav-contact {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 8px 12px;
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(250px, .8fr);
+      align-items: center;
+      gap: 65px;
+      padding-block: 92px 100px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 18px;
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      content: "";
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 700px;
+      margin-bottom: 21px;
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.04;
+      letter-spacing: -.065em;
+    }
+    h1 span { color: var(--green); }
+    .hero-copy {
+      max-width: 600px;
+      margin-bottom: 27px;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 11px; }
+    .button {
+      display: inline-flex;
+      min-height: 45px;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      border: 1px solid var(--ink);
+      border-radius: 9px;
+      padding: 10px 15px;
+      background: var(--ink);
+      color: white;
+      font-size: 13px;
+      font-weight: 750;
+      text-decoration: none;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: #263b31; }
+    .button.secondary { border-color: var(--line); background: white; color: var(--ink); }
+    .button.secondary:hover { background: var(--green-soft); }
+    .button svg { width: 16px; height: 16px; }
+    .hero-card {
+      position: relative;
+      min-height: 325px;
+      overflow: hidden;
+      border: 1px solid #dce5df;
+      border-radius: 23px;
+      padding: 25px;
+      background:
+        linear-gradient(145deg, #fff 5%, #edf5ed 100%);
+      box-shadow: var(--shadow);
+    }
+    .hero-card::before, .hero-card::after {
+      position: absolute;
+      border: 1px solid #bfd2c4;
+      border-radius: 50%;
+      content: "";
+    }
+    .hero-card::before { width: 260px; height: 260px; top: 36px; right: -80px; }
+    .hero-card::after { width: 195px; height: 195px; top: 68px; right: -48px; }
+    .card-label {
+      position: relative;
+      z-index: 1;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .monogram {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      display: grid;
+      width: 145px;
+      height: 145px;
+      transform: translate(-50%, -53%);
+      place-items: center;
+      border: 1px solid #ffffffa6;
+      border-radius: 37px;
+      background: var(--ink);
+      box-shadow: 0 20px 50px #193b2b30;
+      color: var(--lime);
+      font-size: 42px;
+      font-weight: 850;
+      letter-spacing: -.09em;
+      rotate: -7deg;
+    }
+    .card-foot {
+      position: absolute;
+      right: 24px;
+      bottom: 20px;
+      left: 24px;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .card-foot strong { color: var(--green); }
+    .section { padding-block: 79px; border-top: 1px solid var(--line); }
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 25px;
+      margin-bottom: 30px;
+    }
+    .section-heading h2 {
+      margin-bottom: 0;
+      font-size: clamp(30px, 4vw, 43px);
+      line-height: 1.12;
+      letter-spacing: -.055em;
+    }
+    .section-heading p { max-width: 380px; margin-bottom: 2px; color: var(--muted); font-size: 14px; }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 17px;
+    }
+    .project {
+      display: flex;
+      min-height: 306px;
+      flex-direction: column;
+      align-items: flex-start;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 23px;
+      background: var(--surface);
+      box-shadow: 0 8px 25px #183a2908;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .project:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .project-top { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 10px; }
+    .project-icon {
+      display: grid;
+      width: 43px;
+      height: 43px;
+      place-items: center;
+      border-radius: 12px;
+      background: var(--green-soft);
+      color: var(--green);
+    }
+    .project-icon svg { width: 21px; height: 21px; }
+    .project-kind {
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 4px 9px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 750;
+    }
+    .project h3 { margin: 21px 0 8px; font-size: 19px; letter-spacing: -.035em; }
+    .project p { margin-bottom: 17px; color: var(--muted); font-size: 13px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 20px; }
+    .tag {
+      border-radius: 6px;
+      padding: 4px 8px;
+      background: #f1f4f1;
+      color: #48594f;
+      font-size: 10px;
+      font-weight: 700;
+    }
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: auto;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .project-link:hover { color: var(--green-dark); }
+    .project-link svg { width: 14px; height: 14px; }
+
+    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 58px; }
+    .about-intro h2 {
+      max-width: 360px;
+      margin-bottom: 16px;
+      font-size: clamp(30px, 4vw, 42px);
+      line-height: 1.14;
+      letter-spacing: -.055em;
+    }
+    .about-intro p { color: var(--muted); font-size: 14px; }
+    .timeline { position: relative; display: grid; gap: 0; }
+    .timeline::before {
+      position: absolute;
+      top: 10px;
+      bottom: 20px;
+      left: 6px;
+      width: 1px;
+      background: var(--line);
+      content: "";
+    }
+    .timeline-item { position: relative; padding: 0 0 25px 28px; }
+    .timeline-item:last-child { padding-bottom: 0; }
+    .timeline-item::before {
+      position: absolute;
+      top: 8px;
+      left: 2px;
+      width: 9px;
+      height: 9px;
+      border: 2px solid var(--paper);
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 1px var(--green);
+      content: "";
+    }
+    .timeline-item h3 { margin-bottom: 3px; font-size: 15px; }
+    .timeline-item p { margin-bottom: 0; color: var(--muted); font-size: 12px; }
+    .timeline-item .stage { color: var(--green); font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .toolbox {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 11px;
+    }
+    .tool {
+      display: flex;
+      min-height: 75px;
+      align-items: center;
+      gap: 11px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px;
+      background: #ffffffb8;
+      font-size: 12px;
+      font-weight: 750;
+    }
+    .tool span { color: var(--green); font-size: 17px; }
+    .contact {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      border: 1px solid #204837;
+      border-radius: 18px;
+      padding: 34px;
+      background: var(--ink);
+      color: white;
+    }
+    .contact h2 { margin-bottom: 6px; font-size: clamp(27px, 4vw, 38px); line-height: 1.1; letter-spacing: -.05em; }
+    .contact p { margin-bottom: 0; color: #b7c8bd; font-size: 13px; }
+    .contact .button { flex: 0 0 auto; border-color: var(--lime); background: var(--lime); color: var(--ink); }
+    .contact .button:hover { background: #e1fa8d; }
+    .contact .button.secondary-dark {
+      border-color: #ffffff47;
+      background: transparent;
+      color: #fff;
+    }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 9px; }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      padding-block: 25px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 35px; padding-block: 65px 72px; }
+      .hero-card { min-height: 255px; }
+      .section { padding-block: 60px; }
+      .section-heading { align-items: flex-start; flex-direction: column; gap: 10px; }
+      .about-grid { grid-template-columns: 1fr; gap: 30px; }
+      .toolbox { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 540px) {
+      .wrap { width: min(100% - 30px, 1120px); }
+      .topbar { min-height: 67px; }
+      .nav { gap: 13px; }
+      .nav a { font-size: 11px; }
+      .nav a:nth-child(2) { display: none; }
+      .nav .nav-contact { padding: 7px 9px; }
+      h1 { font-size: clamp(40px, 12vw, 58px); }
+      .hero-copy { font-size: 15px; }
+      .projects { grid-template-columns: 1fr; }
+      .project { min-height: 285px; }
+      .contact { align-items: flex-start; flex-direction: column; padding: 25px; }
+      .footer { flex-direction: column; gap: 4px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="wrap topbar">
+    <a class="brand" href="#inicio" aria-label="Maickol Ibañez, inicio">
+      <span class="brand-mark" aria-hidden="true">MI</span>
+      <span>Maickol Ibañez</span>
+    </a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a class="nav-contact" href="#contacto">Contacto <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="contenido" class="wrap">
+    <section class="hero" id="inicio" aria-labelledby="nombre">
+      <div>
+        <p class="eyebrow">Egresado de enseñanza media · En práctica</p>
+        <h1 id="nombre">Hola, soy<br><span>Maickol Alejandro</span><br>Ibañez Veliz.</h1>
+        <p class="hero-copy">Me gusta crear soluciones digitales que ayuden a las personas en su día a día. Aquí comparto algunos proyectos que he desarrollado durante mi formación.</p>
+        <div class="actions">
+          <a class="button" href="#proyectos">
+            Ver mis proyectos
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a class="button secondary" href="https://github.com/musulmani777" target="_blank" rel="noopener noreferrer">
+            GitHub
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.15 1.92 2.91 1.36.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.24-5.1 5.51.4.35.75 1.02.75 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Presentación personal">
+        <span class="card-label">Portafolio personal</span>
+        <div class="monogram" aria-hidden="true">MA</div>
+        <div class="card-foot"><span>Aprender · Crear · Mejorar</span><strong>2026</strong></div>
+      </div>
+    </section>
+
+    <section class="section" id="proyectos" aria-labelledby="proyectos-titulo">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Trabajo seleccionado</p>
+          <h2 id="proyectos-titulo">Proyectos con propósito.</h2>
+        </div>
+        <p>Aplicaciones que he creado para resolver necesidades reales en espacios educativos.</p>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <div class="project-top">
+            <span class="project-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20M8 7h8M8 10h6"/></svg>
+            </span>
+            <span class="project-kind">Aplicación web · Biblioteca</span>
+          </div>
+          <h3>Sistema de reservas de biblioteca</h3>
+          <p>Aplicación para consultar el calendario y solicitar horas en la biblioteca escolar. Incluye una interfaz móvil y una API con almacenamiento SQLite para gestionar las solicitudes.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">HTML · CSS · JS</span><span class="tag">PWA</span></div>
+          <a class="project-link" href="https://musulmani777.github.io/biblioteca-santafilomena/" target="_blank" rel="noopener noreferrer">
+            Abrir aplicación
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+        <article class="project">
+          <div class="project-top">
+            <span class="project-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 22h8m-4-4v4m-5-9 3-3 2 2 4-5"/></svg>
+            </span>
+            <span class="project-kind">Aplicación móvil · Educación</span>
+          </div>
+          <h3>Sala de Enlaces</h3>
+          <p>App móvil para consultar horarios y solicitar el uso de la sala de computación. También permite reportar fallas en los equipos y revisar el estado de las solicitudes.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">HTML · CSS</span><span class="tag">Apps Script</span><span class="tag">Google Sheets</span></div>
+          <a class="project-link" href="https://github.com/musulmani777" target="_blank" rel="noopener noreferrer">
+            Ver mis proyectos en GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+        <article class="project">
+          <div class="project-top">
+            <span class="project-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 22h8m-4-4v4M7 8h10M7 11h4m-4 3h7"/></svg>
+            </span>
+            <span class="project-kind">Panel de administración · Escritorio</span>
+          </div>
+          <h3>Panel de gestión escolar</h3>
+          <p>Herramienta de escritorio para administrar reservas, solicitudes y reportes de equipos, con perfiles para la sala de computación y la biblioteca.</p>
+          <div class="tags"><span class="tag">Electron</span><span class="tag">JavaScript</span><span class="tag">Apps Script</span><span class="tag">Integración de API</span></div>
+          <a class="project-link" href="https://github.com/musulmani777" target="_blank" rel="noopener noreferrer">
+            Ver mis proyectos en GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+        <article class="project">
+          <div class="project-top">
+            <span class="project-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg>
+            </span>
+            <span class="project-kind">App instalable · Android</span>
+          </div>
+          <h3>Versiones móviles de mis proyectos</h3>
+          <p>He preparado aplicaciones móviles instalables para que las soluciones de biblioteca y sala de enlaces puedan utilizarse desde teléfonos Android.</p>
+          <div class="tags"><span class="tag">Android</span><span class="tag">PWA</span><span class="tag">Experiencia móvil</span></div>
+          <a class="project-link" href="https://github.com/musulmani777" target="_blank" rel="noopener noreferrer">
+            Conocer más en GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="sobre-mi" aria-labelledby="sobre-mi-titulo">
+      <div class="about-grid">
+        <div class="about-intro">
+          <p class="eyebrow">Mi camino</p>
+          <h2 id="sobre-mi-titulo">Formándome y sumando experiencia.</h2>
+          <p>Acabo de egresar de 4° medio y actualmente estoy realizando mi práctica en la Escuela Santa Filomena. Me interesa seguir aprendiendo y aportar con herramientas tecnológicas útiles.</p>
+        </div>
+        <div class="timeline" aria-label="Trayectoria educativa y práctica">
+          <div class="timeline-item">
+            <span class="stage">Educación básica</span>
+            <h3>Escuela Claudio Matte</h3>
+            <p>Estudios de enseñanza básica.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="stage">Enseñanza media</span>
+            <h3>Colegio Los Príncipes</h3>
+            <p>Continué mis estudios hasta 2° medio.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="stage">3° y 4° medio</span>
+            <h3>Comercial Bicentenario Albert Blest Gana</h3>
+            <p>Completé mi enseñanza media y egresé de 4° medio.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="stage">Actualmente</span>
+            <h3>Práctica en la Escuela Santa Filomena</h3>
+            <p>Realizando mi práctica profesional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="herramientas-titulo">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Experiencia práctica</p>
+          <h2 id="herramientas-titulo">Tecnologías que he utilizado.</h2>
+        </div>
+        <p>Herramientas aplicadas en mis proyectos; sigo aprendiendo y ampliando mis conocimientos.</p>
+      </div>
+      <div class="toolbox" aria-label="Tecnologías utilizadas">
+        <div class="tool"><span aria-hidden="true">⌘</span>Python</div>
+        <div class="tool"><span aria-hidden="true">▤</span>SQLite</div>
+        <div class="tool"><span aria-hidden="true">〈/〉</span>HTML · CSS · JavaScript</div>
+        <div class="tool"><span aria-hidden="true">✳</span>Google Apps Script</div>
+        <div class="tool"><span aria-hidden="true">▦</span>Google Sheets</div>
+        <div class="tool"><span aria-hidden="true">◉</span>Aplicaciones web PWA</div>
+        <div class="tool"><span aria-hidden="true">▣</span>Electron</div>
+        <div class="tool"><span aria-hidden="true">↗</span>GitHub</div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="contact">
+        <div>
+          <p class="eyebrow" style="color: var(--lime);">Contacto</p>
+          <h2 id="contacto-titulo">¿Conversamos?</h2>
+          <p>Estoy abierto a aprender, colaborar y conocer nuevas oportunidades.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button" href="https://github.com/musulmani777" target="_blank" rel="noopener noreferrer">
+            Mi GitHub <span aria-hidden="true">↗</span>
+          </a>
+          <span class="button secondary-dark" aria-label="WhatsApp: número pendiente de agregar">WhatsApp · número pendiente</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>© 2026 Maickol Alejandro Ibañez Veliz</span>
+    <span>Hecho con dedicación en Chile.</span>
+  </footer>
+</body>
+</html>
